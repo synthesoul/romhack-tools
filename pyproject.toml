@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "romhack-tools"
+version = "0.1.0"
+description = "68000 Mega Drive ROM hacking utilities: object tables, code signatures, build diffs"
+requires-python = ">=3.10"
+dependencies = ["capstone>=5"]
+
+[project.scripts]
+romhack-objfind = "romhack_tools.objfind:main"
+
+[tool.setuptools.packages.find]
+include = ["romhack_tools*"]
