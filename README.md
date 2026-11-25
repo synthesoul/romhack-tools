@@ -1,7 +1,6 @@
 # romhack-tools
 
-68000 Mega Drive (Genesis) ROM hacking utilities, built while tracing the
-Sonic 1 → Sonic 2 conveyor-belt code lineage.
+I built these Motorola 68000 tools while tracing how Sonic 1’s conveyor-belt code carried over to Sonic 2 on the Sega Genesis. I use the object table locator to connect a code address to the game objects that call it.
 
 ## Tools
 
@@ -31,7 +30,7 @@ Example output (S2 Simon Wai prototype):
 | S2 retail | $72 (CNZ) | same core; window parameterized ($30/$70) |
 
 The S1 $68 push-conveyor survives as S2 object $72 from the Simon Wai
-build onward. In retail, $72 is the Chemical Plant Zone belt; MTZ's
+build onward. In retail, $72 is the Casino Night Zone belt, and MTZ's
 conveyor look is object $6C, a path-following pulley platform.
 
 ## Install
