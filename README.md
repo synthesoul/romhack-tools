@@ -40,3 +40,7 @@ conveyor look is object $6C, a path-following pulley platform.
 ## Tests
 
     python -m unittest discover -s tests
+
+## License
+
+I license my Python analysis tools and tests under the [MIT License](LICENSE). I supply the game ROM separately when I run the tools. The license covers my utilities and leaves the game data and the Capstone dependency under their respective terms.
